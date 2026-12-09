@@ -9,6 +9,10 @@ and this project adheres to [Crystal Nest Semantic Versioning](https://crystalne
 
 - Nothing new.
 
+## [v1.0.1] - 2026/12/09
+
+- Ported to Minecraft 26.4.
+
 ## [v1.0.1] - 2026/11/20
 
 - Ported to 26.3.
